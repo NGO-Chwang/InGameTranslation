@@ -1,0 +1,44 @@
+## Interface: 30300
+## Title: HaideTrans
+## Notes: 聊天翻译与副本快捷英文回复
+## Author: 海德
+## SavedVariables: HaidetransDB
+Core.lua
+Chat_Performance.lua
+Dict_Abbrev.lua
+Dict_Chat.lua
+Dict_Addons.lua
+Dict_Raid_WLK.lua
+Dict_Disambig.lua
+Dict_Items.lua
+HaidetransDict-add.lua
+Chat_Grammar.lua
+Lang_ES_to_ZH.lua
+Lang_RU_to_ZH.lua
+Chat_RaidTerms.lua
+Chat_Lexicon.lua
+Chat_WLKPlayerWords.lua
+Chat_Comparatives.lua
+Chat_RealmNames.lua
+Chat_Geography.lua
+Chat_DungeonAliases.lua
+Chat_WordSenses.lua
+Chat_WordContexts.lua
+Chat_SentenceRules.lua
+Chat_NumberAndRoleRules.lua
+Chat_CommonPhrases.lua
+Chat_WordCorrections.lua
+Chat_Contractions.lua
+Chat_ContextRules.lua
+Chat_ConversationRules.lua
+Chat_RaidVehicles.lua
+Chat_RunAndCities.lua
+Chat_RaidSpeech.lua
+Chat_ShamanOrdinals.lua
+Chat_TOCRecruitment.lua
+Chat_TranslationEngine.lua
+Chat_ChannelSettings.lua
+QuickReply_ClassSpecs.lua
+QuickReply_UI.lua
+Lang_ZH_to_EN.lua
+Bindings.xml

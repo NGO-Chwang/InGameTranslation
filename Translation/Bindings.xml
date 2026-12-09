@@ -1,0 +1,8 @@
+<Bindings>
+    <Binding name="HAIDETRANS_TOGGLE" header="HAIDETRANS">
+        Haidetrans_ToggleTranslation();
+    </Binding>
+    <Binding name="HAIDETRANS_QUICK_REPLY" header="HAIDETRANS">
+        Haidetrans_ToggleCompose();
+    </Binding>
+</Bindings>
